@@ -1,0 +1,43 @@
+# Database Schema
+
+## Users
+* username (string, not null, unique, indexed)
+* location (string, optional)
+* email (string, not null, unique)
+* password_digest (string, not null)
+* session_token (string, not null, indexed)
+
+Users will have many routes, workouts, comments, friends, and cheers.
+
+## Routes
+* title (string, not null)
+* description (string, optional)
+* location (string, not null, indexed)
+* creator_id (integer, not null, indexed)
+
+Routes will belong to a creator(User). They will have many workouts, cheers, and comments.
+
+## Workouts
+* title (string, not null)
+* body (string, optional)
+* type (string, not null, indexed)
+* distance (integer, optional)
+* start_time (time, not null)
+* end_time (time, not null)
+* user_id (integer, not null, indexed)
+* route_id (integer, not null, indexed)
+
+Workouts will belong to a User and Route. They will also have many cheers and comments.
+
+## Comments
+* author_id (integer, not null, indexed)
+* workout_id (integer, not null, indexed)
+* route_id (integer, not null, indexed)
+
+Comments is a joins table. Each comment will belong to an authour(User), and also to a Workout or Route (not both).
+
+## Friends
+* user_id (integer, not null, indexed)
+* friend_id (integer, not null, indexed)
+
+Friends is a joins table. It will link Users can have many Friends(Users) through this table.
