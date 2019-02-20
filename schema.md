@@ -1,11 +1,13 @@
 # Database Schema
 
 ## Users
-* username (string, not null, unique, indexed)
-* location (string, optional)
-* email (string, not null, unique)
-* password_digest (string, not null)
-* session_token (string, not null, indexed)
+| column name | data type | details |
+|---|---|---|
+| username | string | not null, unique, indexed |
+| location | string | optional |
+| email | string | not null, unique |
+| password_digest | string | not null |
+| session_token | string | not null, indexed |
 
 Users will have many routes, workouts, comments, friends, and cheers.
 
