@@ -34,7 +34,14 @@ Workouts will belong to a User and Route. They will also have many cheers and co
 * workout_id (integer, not null, indexed)
 * route_id (integer, not null, indexed)
 
-Comments is a joins table. Each comment will belong to an authour(User), and also to a Workout or Route (not both).
+Comments is a joins table. Each comment will belong to an author(User), and also to a Workout or Route (not both).
+
+## Cheers
+* author_id (integer, not null, indexed)
+* workout_id (integer, not null, indexed)
+* route_id (integer, not null, indexed)
+
+Cheers is a joins table. Each cheer will belong to an author(User), and also to a Workout or Route (not both).
 
 ## Friends
 * user_id (integer, not null, indexed)
