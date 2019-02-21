@@ -1,15 +1,14 @@
 # Database Schema
 
-## Users
+## `Users`
 | column name | data type | details |
 |---|---|---|
-| username | string | not null, unique, indexed |
+| email | string | not null, unique, indexed |
 | location | string | optional |
-| email | string | not null, unique |
 | password_digest | string | not null |
 | session_token | string | not null, indexed |
 
-* Users have many routes workouts, comments, friends, and cheers
++ Users have many routes workouts, comments, friends, and cheers
 
 ## Routes
 | column name | data type | details |
