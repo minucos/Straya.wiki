@@ -5,7 +5,6 @@
 |---|---|---|
 | `id` | integer | not null, primary key |
 | `email` | string | not null, unique, indexed |
-| `location` | string | optional |
 | `password_digest` | string | not null |
 | `session_token` | string | not null, indexed |
 
@@ -43,6 +42,7 @@
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
+| `body` | string | not null |
 | `author_id` | integer | not null, indexed |
 | `workout_id` | integer | not null, indexed |
 | `route_id` | integer | not null, indexed |
