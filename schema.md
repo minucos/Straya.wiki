@@ -1,68 +1,68 @@
 # Database Schema
 
-## `Users`
+## `users`
 | column name | data type | details |
 |---|---|---|
-| email | string | not null, unique, indexed |
-| location | string | optional |
-| password_digest | string | not null |
-| session_token | string | not null, indexed |
+| `email` | string | not null, unique, indexed |
+| `location` | string | optional |
+| `password_digest` | string | not null |
+| `session_token` | string | not null, indexed |
 
 + Users have many routes workouts, comments, friends, and cheers
 
-## Routes
+## `routes`
 | column name | data type | details |
 |---|---|---|
-| title | string | not null |
-| description | string | optional |
-| location | string | not null, indexed |
-| creator_id | integer | not null, indexed |
+| `title` | string | not null |
+| `description` | string | optional |
+| `location` | string | not null, indexed |
+| `creator_id` | integer | not null, indexed |
 
 * Routes belong to a creator(User)
 * Routes have many workouts, cheers, and comments
 
-## Workouts
+## `workouts
 | column name | data type | details |
 |---|---|---|
-| title | string | not null |
-| body | string | optional |
-| type | string | not null, indexed |
-| distance | integer | optional |
-| start_time | time | not null |
-| end_time | time, not null |
-| user_id | integer | not null, indexed |
-| route_id | integer | not null, indexed |
+| `title` | string | not null |
+| `body` | string | optional |
+| `type` | string | not null, indexed |
+| `distance` | integer | optional |
+| `start_time` | time | not null |
+| `end_time` | time, not null |
+| `user_id` | integer | not null, indexed |
+| `route_id` | integer | not null, indexed |
 
 * Workouts belong to a User and Route
 * Workouts have many cheers and comments
 
-## Comments
+## `comments`
 | column name | data type | details |
 |---|---|---|
-|author_id | integer | not null, indexed |
-|workout_id | integer | not null, indexed |
-|route_id | integer | not null, indexed |
+| `author_id` | integer | not null, indexed |
+| `workout_id` | integer | not null, indexed |
+| `route_id` | integer | not null, indexed |
 
 * Comments is a joins table
 * Comments belong to an author(User)
 * Comments belong to a Workout or Route (not both)
 
-## Cheers
+## `cheers`
 | column name | data type | details |
 |---|---|---|
-| author_id | (integer | not null, indexed |
-| workout_id | integer | not null, indexed |
-| route_id |integer | not null, indexed |
+| `author_id` | (integer | not null, indexed |
+| `workout_id` | integer | not null, indexed |
+| `route_id` |integer | not null, indexed |
 
 * Cheers is a joins table
 * Cheers belong to an author(User)
 * Cheers belong to a Workout or Route (not both)
 
-## Friends
+## `friends`
 | column name | data type | details |
 |---|---|---|
-| user_id | integer | not null, indexed |
-| friend_id | integer | not null, indexed |
+| `user_id` | integer | not null, indexed |
+| `friend_id` | integer | not null, indexed |
 
 * Friends is a joins table
 * It will link Users can have many Friends(Users) through this table
