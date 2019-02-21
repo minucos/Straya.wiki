@@ -3,6 +3,7 @@
 ## `users`
 | column name | data type | details |
 |---|---|---|
+| `id` | integer | not null, primary key |
 | `email` | string | not null, unique, indexed |
 | `location` | string | optional |
 | `password_digest` | string | not null |
@@ -13,6 +14,7 @@
 ## `routes`
 | column name | data type | details |
 |---|---|---|
+| `id` | integer | not null, primary key |
 | `title` | string | not null |
 | `description` | string | optional |
 | `location` | string | not null, indexed |
@@ -21,9 +23,10 @@
 * Routes belong to a creator(User)
 * Routes have many workouts, cheers, and comments
 
-## `workouts
+## `workouts`
 | column name | data type | details |
 |---|---|---|
+| `id` | integer | not null, primary key |
 | `title` | string | not null |
 | `body` | string | optional |
 | `type` | string | not null, indexed |
@@ -39,6 +42,7 @@
 ## `comments`
 | column name | data type | details |
 |---|---|---|
+| `id` | integer | not null, primary key |
 | `author_id` | integer | not null, indexed |
 | `workout_id` | integer | not null, indexed |
 | `route_id` | integer | not null, indexed |
@@ -50,6 +54,7 @@
 ## `cheers`
 | column name | data type | details |
 |---|---|---|
+| `id` | integer | not null, primary key |
 | `author_id` | (integer | not null, indexed |
 | `workout_id` | integer | not null, indexed |
 | `route_id` |integer | not null, indexed |
@@ -61,6 +66,7 @@
 ## `friends`
 | column name | data type | details |
 |---|---|---|
+| `id` | integer | not null, primary key |
 | `user_id` | integer | not null, indexed |
 | `friend_id` | integer | not null, indexed |
 
