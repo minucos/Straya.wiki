@@ -26,6 +26,10 @@
 + `PATCH` `/api/routes/:id` edits a route
 + `DELETE` `/api/routes/:id` removes a route
 
+### **`comments`**
++ `POST` `/api/workouts/workout_id/comments` comment on to a workout
++ `DELETE` `/api/workouts/workout_id/comments` remove your comment from a workout
+
 ### **`cheers`**
 + `POST` `/api/workouts/workout_id/cheers` cheer on to a workout
 + `DELETE` `/api/workouts/workout_id/cheers` remove your cheer from a workout
