@@ -5,20 +5,14 @@
       1: {
          id: 1,
          email: "paulhogan@dundee.com.au"
-         password_digest: 
-         session_token: 
       },
       2: {
          id: 2,
          email: "tobias.dundridge@900dollarydoos.com.au"
-         password_digest: 
-         session_token: 
       },
       3: {
          id: 3,
          email: "andy@thegoodword.gov.au"
-         password_digest: 
-         session_token: 
       }
     },
     routes: {
@@ -27,21 +21,21 @@
          title: "A Booting"
          description: "Don't worry, its just a little kick in the run"
          location: "Canberra, ACT, Australia"
-         creator_id: 3
+         creatorId: 3
       },
       2: {
          id: 2,
          title: "Neighbours"
          description: "Going next door ain't easy in Oz"
          location: "Alice Springs, NT, Australia"
-         creator_id: 2
+         creatorId: 2
       },
       3: {
          id: 3,
          title: "Funnel Web Sprint"
          description: "Don't forget to check your shoes before taking on this route"
          location: "Sydney, NSW, Australia"
-         creator_id: 1
+         creatorId: 1
       },
     },
     workouts: {
@@ -51,10 +45,10 @@
          body: "The neighbours confirmed theirs is also draining clockwise"
          type: "cycle"
          distance: 60
-         start_time: 12:00
-         end_time: 19:00
-         user_id: 1
-         route_id: 2
+         startTime: 12:00
+         endTime: 19:00
+         userId: 1
+         routeId: 2
       },
       2: {
          id: 2,
@@ -62,10 +56,10 @@
          body: "Bring out the boot!"
          type: "run"
          distance: 4
-         start_time: 15:30
-         end_time: 16:00
-         user_id: 3
-         route_id: 1
+         startTime: 15:30
+         endTime: 16:00
+         userId: 3
+         routeId: 1
       },
       3: {
          id: 3,
@@ -73,70 +67,70 @@
          body: "THIS is a knife!"
          type: "run"
          distance: 10
-         start_time: 23:00
-         end_time: 00:00
-         user_id: 1
-         route_id: 3
+         startTime: 23:00
+         endTime: 00:00
+         userId: 1
+         routeId: 3
       }
     },
     comments: {
       1: {
          id: 1,
          body: "This workout cost us 900 dollarydoos"
-         author_id: 4
-         route_id: 2
-         workout_id: 1
+         authorId: 4
+         routeId: 2
+         workoutId: 1
       },
       2: {
          id: 2,
          body: "Hey! Mr Prime Minister! I've got a complaint.... ANDY!!!"
-         author_id: 5
-         route_id: 1
-         workout_id: 2
+         authorId: 5
+         routeId: 1
+         workoutId: 2
       },
       3: {
          id: 3,
          body: "I see you've played knifey-spoony before"
-         author_id: 6
-         route_id: 3
-         workout_id: 3
+         authorId: 6
+         routeId: 3
+         workoutId: 3
       }
     },
     cheers: {
       1: {
          id: 1,
-         author_id: 1
-         route_id: 2
-         workout_id: 3
+         authorId: 1
+         routeId: 2
+         workoutId: 3
       },
       2: {
          id: 1,
-         author_id: 3
-         route_id: 3
-         workout_id: 2
+         authorId: 3
+         routeId: 3
+         workoutId: 2
       },
       3: {
          id: 1,
-         author_id: 2
-         route_id: 1
-         workout_id: 1
+         authorId: 2
+         routeId: 1
+         workoutId: 1
       }
     },
     friends: {
       1: {
          id: 1,
-         user_id: 1
-         friend_id: 2 
+         userId: 1
+         friendId: 2 
       },
       2: {
          id: 1,
-         user_id: 3
-         friend_id: 1 
+         userId: 3
+         friendId: 1 
       },
       3: {
          id: 1,
-         user_id: 2
-         friend_id: 1 
+         userId: 2
+         friendId: 1 
       }
     }
   },
