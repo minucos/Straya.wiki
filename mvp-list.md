@@ -20,11 +20,4 @@ Straya is a clone of the popular Strava fitness application. It allows users to 
 ### 6. Workout statistics (1 day)
   + The user can access statistics of all uploaded workouts, and filter by various categories e.g. year
 
-### 7. Friends
-  + User is able to add other users as friends
-
-### 8. Workout comments and likes
-  + user can comment on and like workouts by their friends
-
-### 9. Social Feed
-  + User's feed is updated to also show workouts completed by users they have added as friends
+### 7. Production README
