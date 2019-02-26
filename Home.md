@@ -2,7 +2,7 @@ Welcome to the Straya wiki!
 
 # Straya Design Documents
 
-[Staya Live Demo!](Not yet Active)
+[Straya Live Demo!](Not yet Active)
 
 + [MVP List](https://github.com/minucos/Straya/wiki/mvp-list)
 + [Database Schema](https://github.com/minucos/Straya/wiki/schema)
