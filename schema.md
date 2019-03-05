@@ -41,10 +41,9 @@
 | `body` | string | optional |
 | `type` | string | not null, indexed |
 | `distance` | integer | optional |
-| `start_time` | time | not null |
-| `end_time` | time, not null |
+| `duration` | time | not null |
 | `user_id` | integer | not null, foreign key, indexed |
-| `route_id` | integer | not null, foreign key, indexed |
+| `route_id` | integer | foreign key, indexed |
 
 * Workouts belong to a User and Route
 * Workouts have many cheers and comments
@@ -66,9 +65,9 @@
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `author_id` | (integer | not null, foreign key, indexed |
+| `author_id` | integer | not null, foreign key, indexed |
 | `workout_id` | integer | not null, foreign key, indexed |
-| `route_id` |integer | not null, foreign key, indexed |
+| `route_id` | integer | not null, foreign key, indexed |
 
 * Cheers is a joins table
 * Cheers belong to an author(User)
